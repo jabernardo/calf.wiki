@@ -73,5 +73,8 @@ $home = new \Calf\HTTP\Route('/', function($req, $res) {
 ## getCookies `:array`
 Return cookies set in the response.
 
+## compress
+Compress output (gzip).
+
 ## render `:void`
 Set response headers and cookies, and print response text.
