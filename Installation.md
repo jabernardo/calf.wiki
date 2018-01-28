@@ -1,4 +1,4 @@
-## Composer Installation
+## Composer
 
 What's composer? 
 > Composer is a dependency manager for PHP. Click [here](https://getcomposer.org/) for more information about composer.
