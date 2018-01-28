@@ -1,2 +1,1 @@
-# Welcome to Calf!
-Calf is yet another micro-framework for PHP.
+Calf is yet another micro-framework for PHP. This project was originally named `minion-router`.
