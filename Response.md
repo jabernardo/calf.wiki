@@ -56,3 +56,22 @@ $res->setHeader("Content-Disposition: attachment");
 ### getHeaders `:array`
 Return headers set in the response.
 
+## setCookie
+Set cookie(s) in the response.
+
+```php
+<?php
+
+$home = new \Calf\HTTP\Route('/', function($req, $res) {
+        $res->set(['message' => 'Hello World!']);
+        $res->setCookie(['Hello'=>'World']);
+
+        return $res->get(true);
+    });
+
+```
+## getCookies `:array`
+Return cookies set in the response.
+
+## render `:void`
+Set response headers and cookies, and print response text.
