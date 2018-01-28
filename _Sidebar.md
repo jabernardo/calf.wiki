@@ -2,5 +2,6 @@
 - [Installation](https://github.com/jabernardo/calf/wiki/Installation)
 - [Hello World!](https://github.com/jabernardo/calf/wiki/Hello-World!)
 - [Router](https://github.com/jabernardo/calf/wiki/Router)
+- [Response](https://github.com/jabernardo/calf/wiki/Response)
 - [Routes](https://github.com/jabernardo/calf/wiki/New-Route)
 - [Route Group](https://github.com/jabernardo/calf/wiki/Route-Group)
