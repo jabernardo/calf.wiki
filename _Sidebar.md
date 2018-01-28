@@ -6,3 +6,4 @@
 - [Request](https://github.com/jabernardo/calf/wiki/Response)
 - [Routes](https://github.com/jabernardo/calf/wiki/New-Route)
 - [Route Group](https://github.com/jabernardo/calf/wiki/Route-Group)
+- [Middlewares](https://github.com/jabernardo/calf/wiki/Middlewares)
