@@ -1,5 +1,3 @@
-# Groupings...
-
 It's really hard to manage a large scale application having to many routes, right?
 Calf offers a grouping of routes.
 
