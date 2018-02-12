@@ -40,6 +40,7 @@ $router->add($home);
 
 // Then let the Router do its work.
 $response = $router->dispatch();
+// Render response
 $response->render();
 
 ```
@@ -92,6 +93,7 @@ $router->add($home);
 
 // Then let the Router do its work.
 $response = $router->dispatch();
+// Render response
 $response->render();
 ```
 > Hello World!
