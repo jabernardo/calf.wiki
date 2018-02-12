@@ -18,6 +18,6 @@ and so running it.
 ```php
 <?php
 
-$router->dispatch();
+$response = $router->dispatch();
 
 ```
