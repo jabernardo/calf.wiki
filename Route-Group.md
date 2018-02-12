@@ -35,6 +35,7 @@ $productsGroup->add(
 $router->addGroup($productsGroup);
 
 // Then let the Router do its work.
-$router->dispatch();
+$response = $router->dispatch();
+$response->render();
 
 ```
