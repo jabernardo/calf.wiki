@@ -39,7 +39,8 @@ $home->addMiddleware(function(Request $req, Response $res, callable $next) {
 $router->add($home);
 
 // Then let the Router do its work.
-$router->dispatch();
+$response = $router->dispatch();
+$response->render();
 
 ```
 > Hello World!
@@ -90,7 +91,7 @@ $home->addMiddleware(new TestMiddleware());
 $router->add($home);
 
 // Then let the Router do its work.
-$router->dispatch();
-
+$response = $router->dispatch();
+$response->render();
 ```
 > Hello World!
