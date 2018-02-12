@@ -17,7 +17,8 @@ $home = new Route('/', function(Request $req, Response $res, array $args) {
 
 $router->add($home);
 
-$router->dispatch();
+$response = $router->dispatch();
+$response->render();
 ```
 
 ## Pretty URL
@@ -40,7 +41,8 @@ $home = new Route('/{name}', function(Request $req, Response $res, array $args) 
 
 $router->add($home);
 
-$router->dispatch();
+$response = $router->dispatch();
+$response->render();
 ```
 
 Run above example into PHP build-it Web Server
