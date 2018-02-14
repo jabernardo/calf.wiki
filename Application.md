@@ -42,3 +42,41 @@ $home = new \Calf\HTTP\Route('/', function(\Calf\HTTP\Request $req, \Calf\HTTP\R
 $app->add($home);
 
 ```
+
+### addGroup `:void`
+Add route group.
+
+```php
+
+// Products Service Route Group
+$products = new \Calf\HTTP\RouteGroup('products');
+$products->add(
+    // Test using url:
+    // {host}/products/get
+    new \Calf\HTTP\Route('/get', function(\Calf\HTTP\Request $req, \Calf\HTTP\Response $res, array $args = []) {
+        $res->write($this->getProducts);
+        return $res;
+    }, 'GET')
+);
+$products->add(
+    // Test using url:
+    // {host}/products/get/{fruits|supplies|...}
+    new \Calf\HTTP\Route('/get/{category:\w+}', function(\Calf\HTTP\Request $req, \Calf\HTTP\Response $res, array $args = []) {
+        $prods = [];
+        $category = $args['category'];
+        if (!isset($this->getProducts[$category])) {
+            $res->write('No products found for keyword: ' .$category);
+            return $res;
+        }
+        
+        $prods = $this->getProducts[$category];
+        $res->write('Available: ');
+        $res->write(implode(', ', $prods));
+        return $res;
+    }, 'GET')
+);
+
+// Register route group to application
+$app->addGroup($products);
+
+```
