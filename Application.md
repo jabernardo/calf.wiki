@@ -24,3 +24,21 @@ $container->getProducts = function(\Calf\Saddle $c) {
 $app = new \Calf\App($container);
 
 ```
+
+## Functions
+
+### add `:void`
+Add a new route to the application.
+
+```php
+// Our homepage
+$home = new \Calf\HTTP\Route('/', function(\Calf\HTTP\Request $req, \Calf\HTTP\Response $res, array $args = []) {
+    // $this->message is the data from our container
+    $res->write($this->message);
+    // Return response
+    return $res;
+}, ['GET', 'POST']);
+
+$app->add($home);
+
+```
