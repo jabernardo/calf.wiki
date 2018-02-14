@@ -30,6 +30,10 @@ $app = new \Calf\App($container);
 ### add `:void`
 Add a new route to the application.
 
+#### Parameters:
+- `$route`: `\Calf\HTTP\Route` - Route to be added.
+
+
 ```php
 // Our homepage
 $home = new \Calf\HTTP\Route('/', function(\Calf\HTTP\Request $req, \Calf\HTTP\Response $res, array $args = []) {
@@ -45,6 +49,9 @@ $app->add($home);
 
 ### addGroup `:void`
 Add route group.
+
+#### Parameters:
+- `$group`: `\Calf\HTTP\RouteGroup` - Route group to be added.
 
 ```php
 
@@ -80,3 +87,34 @@ $products->add(
 $app->addGroup($products);
 
 ```
+
+### getContainer `:\Calf\Saddle`
+Returns the Calf Saddle (Dependency Container) that the application is using.
+
+### getRouter `:\Calf\HTTP\Router`
+Returns the Calf Router instantiated by the application.
+
+### run: `\Calf\HTTP\Response`
+Run the Calf Application.
+
+#### Parameters:
+- `$silent`: `boolean` `(false)` - Do not render response
+
+```php
+$response = $app->run(true);
+```
+
+## Middlewares
+Calf Application also allows application-level middlewares.
+
+```php
+
+$app->addMiddleware(function(\Calf\HTTP\Request $req, \Calf\HTTP\Response $res, callable $next) {
+    $res->write('[BEGIN]');
+    $next($req, $res);
+    $res->write('[END]');
+    return $res;
+});
+
+```
+
