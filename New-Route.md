@@ -57,3 +57,25 @@ Visit `localhost:8080/John`
 
 Example will output:
 > Hi, John
+
+## Patterns
+Calf Routing allows you to use regular expression for creating route
+
+### Defining Route
+
+```php
+<?php
+
+$get = new Route('/get/{key:pattern}',...
+
+?>
+```
+
+#### Example
+
+```php
+<?php
+
+$get = new Route('/get/{product:\w+}/{count:\d+}', ...
+
+?>
