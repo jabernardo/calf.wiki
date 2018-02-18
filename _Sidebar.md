@@ -8,3 +8,4 @@
 - [Route Group](https://github.com/jabernardo/calf/wiki/Route-Group)
 - [Application](https://github.com/jabernardo/calf/wiki/Application)
 - [Middlewares](https://github.com/jabernardo/calf/wiki/Middlewares)
+- [Dependency Container](https://github.com/jabernardo/calf/wiki/Dependency-Container)
