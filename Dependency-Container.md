@@ -44,7 +44,7 @@ $products->add(
     new \Calf\HTTP\Route('/get', function(\Calf\HTTP\Request $req, \Calf\HTTP\Response $res, array $args = []) {
         $res->write($this->getProducts);
         return $res;
-    }, 'GET')
+    }, ['GET'])
 );
 
 ```
