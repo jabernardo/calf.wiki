@@ -1,53 +1,23 @@
-## is `:boolean`
-Check if request variable are set.
+## input($name, $val = null)
+Get request input
 
 ### Parameters:
-- `$requests`:`mixed` - HTTP Request Method (default `null`)
+- `$name`:`string` - Input name
+- `$val`:`mixed|null` - Default value
 
-```php
-$home = new Route('/', function(Request $req, Response $res, array $args) {
-    if ($req->is('new-user')) {
-        $res->setCookie(['Hello'=>'World']);
-    }
-    return $res->set('Hello World');
-});
-```
-
-## isMethod `:boolean`
-Check if provided HTTP request method is set.
+## inputs(array $names, $val = null)
+Get request inputs
 
 ### Parameters:
-- `$method`:`string` - HTTP Method
+- `$name`:`string` - Input name
+- `$val`:`mixed|null` - Default value
 
-```php
-$home = new Route('/', function(Request $req, Response $res, array $args) {
-    if ($req->isMethod('POST')) {
-        $res->setCookie(['Hello'=>'World']);
-    }
-    return $res->set('Hello World');
-});
-```
-
-## get `:array`
-Get specified or all HTTP requests.
+## query($name, $val = null)
+Get query parameter sent
 
 ### Parameters:
-- `$requests`:`mixed` - HTTP Request Method (default `null`)
+- `$name`:`string` - Input name
+- `$val`:`mixed|null` - Default value
 
-```php
-$home = new Route('/', function(Request $req, Response $res, array $args) {
-    return $req->get(["name"]);
-});
-```
-## getMethod `:string`
-Get HTTP Request method.
-
-## getURL `:string`
-Get HTTP Request URI.
-
-## getHeader `:string`
-Get specified HTTP Request header.
-
-## getHeaders `:array`
-Get HTTP Request headers.
-
+## queries(array $names, $default = null)
+Get query parameters sent
